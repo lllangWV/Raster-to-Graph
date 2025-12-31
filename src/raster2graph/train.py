@@ -2,14 +2,14 @@ import argparse
 import gc
 import torch
 from torch.utils.data import DataLoader
-import util.misc as utils
-from args import get_args_parser
-from datasets.dataset import MyDataset
-from engine import train_one_epoch, evaluate_iter
-from models.build import build_model, build_criterion, build_postprocessor
-from util.output_utils import make_outputdir_and_log
-from util.param_print_utils import match_name_keywords
-from util.random_utils import set_random_seed
+from .utils import misc as misc_utils
+from .args import get_args_parser
+from .datasets.dataset import MyDataset
+from .engine import train_one_epoch, evaluate_iter
+from .models.build import build_model, build_criterion, build_postprocessor
+from .utils.output_utils import make_outputdir_and_log
+from .utils.param_print_utils import match_name_keywords
+from .utils.random_utils import set_random_seed
 import numpy as np
 
 torch.set_printoptions(threshold=np.inf, linewidth=999999)
@@ -31,10 +31,10 @@ dataset_val = MyDataset(args.dataset_path + '/val', args.dataset_path + '/annot_
 # you can try num_workers>0 in linux
 data_loader_train = DataLoader(dataset_train, batch_size=args.batch_size, shuffle=True,
                                drop_last=True,
-                               collate_fn=utils.collate_fn, num_workers=0,
+                               collate_fn=misc_utils.collate_fn, num_workers=0,
                                pin_memory=True)
 data_loader_val = DataLoader(dataset_val, batch_size=1, shuffle=False,
-                             drop_last=False, collate_fn=utils.collate_fn, num_workers=0,
+                             drop_last=False, collate_fn=misc_utils.collate_fn, num_workers=0,
                              pin_memory=True)
 
 param_dicts = [

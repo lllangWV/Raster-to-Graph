@@ -1,11 +1,11 @@
 import torch
-from models.position_encoding import PositionEmbeddingSine
-from models.criterion import SetCriterion
-from models.deformable_detr import DeformableDETR
-from models.deformable_transformer import DeformableTransformer
-from models.backbone import Joiner, Backbone
-from models.matcher import HungarianMatcher
-from models.postprocess import PostProcess
+from .position_encoding import PositionEmbeddingSine
+from .criterion import SetCriterion
+from .deformable_detr import DeformableDETR
+from .deformable_transformer import DeformableTransformer
+from .backbone import Joiner, Backbone
+from .matcher import HungarianMatcher
+from .postprocess import PostProcess
 
 
 def build_backbone_with_position_embedding(args):

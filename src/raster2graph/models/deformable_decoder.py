@@ -1,9 +1,9 @@
 import torch
 from torch import nn
 
-from models.ops.modules import MSDeformAttn
-from util.activation import _get_activation_fn
-from util.nn_utils import _get_clones
+from .ops.modules import MSDeformAttn
+from ..utils.activation import _get_activation_fn
+from ..utils.nn_utils import _get_clones
 
 
 class DeformableTransformerDecoderLayer(nn.Module):

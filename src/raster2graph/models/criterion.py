@@ -1,7 +1,7 @@
 import torch
 import torch.nn.functional as F
 from torch import nn
-from util.nn_utils import sigmoid_focal_loss
+from ..utils.nn_utils import sigmoid_focal_loss
 
 
 class SetCriterion(nn.Module):

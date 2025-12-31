@@ -3,9 +3,9 @@ import copy
 import cv2
 import numpy as np
 
-from util.edges_utils import get_edges_alldirections
-from util.metric_utils import get_results, get_results_visual
-from util.semantics_dict import semantics_dict, semantics_dict_rev, semantics_dict_color
+from .edges_utils import get_edges_alldirections
+from .metric_utils import get_results, get_results_visual
+from .semantics_dict import semantics_dict, semantics_dict_rev, semantics_dict_color
 
 
 

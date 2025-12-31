@@ -7,9 +7,9 @@ import numpy as np
 import torch
 from matplotlib import pyplot as plt
 
-from util.geom_utils import is_clockwise_or_not, x_axis_angle, get_quadrant, counter_degree, rotate_degree_clockwise_from_counter_degree, \
+from .geom_utils import is_clockwise_or_not, x_axis_angle, get_quadrant, counter_degree, rotate_degree_clockwise_from_counter_degree, \
     rotate_degree_counterclockwise_from_counter_degree, poly_area
-from util.metric_utils import get_results, get_results_float_with_semantic
+from .metric_utils import get_results, get_results_float_with_semantic
 
 
 def graph_to_tensor(graph):

@@ -2,8 +2,8 @@ import torch
 import torch.nn.functional as F
 import torchvision
 from typing import List
-from util.misc import NestedTensor
-from util.normalization import FrozenBatchNorm2d
+from ..utils.misc import NestedTensor
+from ..utils.normalization import FrozenBatchNorm2d
 from collections import OrderedDict
 from torch import nn
 from typing import Dict

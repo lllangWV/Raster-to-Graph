@@ -3,7 +3,7 @@ import random
 import numpy as np
 import torch
 
-from util import misc
+from . import misc
 
 
 def set_random_seed(args):

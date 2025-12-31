@@ -1,6 +1,6 @@
 import copy
 import math
-from util.geom_utils import *
+from .geom_utils import *
 
 
 def calculate_AP(valid_results, ground_truths, confidence_final):

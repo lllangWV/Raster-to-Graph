@@ -7,9 +7,9 @@ import torch
 import numpy as np
 from PIL import Image
 
-from util.edges_utils import get_edges_alldirections, get_edges_alldirections_rev
-from util.math_utils import clip
-from util.mean_std import mean, std
+from .edges_utils import get_edges_alldirections, get_edges_alldirections_rev
+from .math_utils import clip
+from .mean_std import mean, std
 
 
 def data_to_cuda(samples, targets):

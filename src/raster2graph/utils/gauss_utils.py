@@ -1,7 +1,7 @@
 import numpy as np
 from PIL import Image
 
-from util.mean_std import mean, std
+from .mean_std import mean, std
 
 
 def to_noise(square_size):

@@ -9,9 +9,9 @@
 import torch
 from torch import nn
 from torch.nn.init import constant_, normal_, kaiming_uniform_
-from models.deformable_decoder import DeformableTransformerDecoder, DeformableTransformerDecoderLayer
-from models.deformable_encoder import DeformableTransformerEncoderLayer, DeformableTransformerEncoder
-from models.ops.modules import MSDeformAttn
+from .deformable_decoder import DeformableTransformerDecoder, DeformableTransformerDecoderLayer
+from .deformable_encoder import DeformableTransformerEncoderLayer, DeformableTransformerEncoder
+from .ops.modules import MSDeformAttn
 
 
 class DeformableTransformer(nn.Module):

@@ -8,11 +8,11 @@ import torch.utils.data
 from PIL import Image
 from torch.utils.data import Dataset
 import torchvision.transforms.functional as F
-from util.data_utils import l1_dist
-from util.graph_utils import graph_to_tensor
-from util.image_id_dict import d
-from util.mean_std import mean, std
-from util.semantics_dict import semantics_dict
+from ..utils.data_utils import l1_dist
+from ..utils.graph_utils import graph_to_tensor
+from ..utils.image_id_dict import d
+from ..utils.mean_std import mean, std
+from ..utils.semantics_dict import semantics_dict
 
 
 class MyDataset(Dataset):

@@ -2,8 +2,8 @@ import torch
 import torch.nn.functional as F
 from torch import nn
 import math
-from util.misc import (NestedTensor, inverse_sigmoid)
-from util.anumber_utils import anumber_func
+from ..utils.misc import (NestedTensor, inverse_sigmoid)
+from ..utils.anumber_utils import anumber_func
 from .mlp import MLP
 
 
